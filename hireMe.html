@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hire Hassan</title>
+    <link rel="stylesheet" href="/hireme.css">
+</head>
+<body>
+
+    <main class="form-container">
+
+        <section class="contact-card">
+
+            <div class="form-header">
+                <span class="tag">LET'S WORK TOGETHER</span>
+                <h1>Hire <span>Hassan.</span></h1>
+                <p>
+                    Have a project in mind or looking for someone
+                    with technical skills? I'd love to hear from you.
+                </p>
+            </div>
+
+            <form id="hireForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="+1 234 567 8900"
+                               pattern="[+]?[0-9\s().-]{7,20}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company"
+                               placeholder="Your company">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city"
+                               placeholder="Your city">
+                    </div>
+                    <!-- reasons fo contacting -->
+                    <div class="form-group">
+                        <label for="subject">Reason for Contact *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select an option</option>
+                            <option value="Job Opportunity">Job Opportunity</option>
+                            <option value="Freelance Project">Freelance Project</option>
+                            <option value="Software Development">Software Development</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Collaboration">Collaboration</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group message-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message"
+                              rows="5" maxlength="500"
+                              placeholder="Tell me about your opportunity or project..."
+                              required></textarea>
+
+                    <div class="character-count">
+                        <span id="charCount">0</span>/500 characters
+                    </div>
+                </div>
+
+                <div class="form-footer">
+
+                    <button type="submit" id="submitBtn">
+                        Submit Your Details
+                        <span>→</span>
+                    </button>
+
+                    <p class="privacy-note">
+                        Your information will only be used to contact you.
+                    </p>
+
+                </div>
+
+                <div id="successMessage" class="success-message" role="status">
+                    <span>✓</span>
+                    Thank you! Your details have been submitted successfully.
+                </div>
+
+            </form>
+
+            <div class="form-bottom">
+                <span>HASSAN ALI K.</span>
+                <span>SOFTWARE & ELECTRICAL ENGINEER</span>
+            </div>
+
+        </section>
+
+    </main>
+<script src="index.js"></script>
+</body>
+</html>

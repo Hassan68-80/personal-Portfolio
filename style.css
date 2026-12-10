@@ -365,3 +365,190 @@ section .title::after{
 }.skills-content .right .java::before{
     width: 90%;
 }
+/* hire me*/
+.form-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: var(--dark-brown);
+    margin-bottom: 12px;
+}
+
+.form-header h1 span {
+    color: var(--medium-brown);
+}
+
+.form-header p {
+    max-width: 480px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* Form grid */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--brown);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    background: #fffefa;
+    color: var(--dark-brown);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    transition: all 0.25s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #b2a496;
+}
+
+/* Input focus effects */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--medium-brown);
+    box-shadow: 0 0 0 3px rgba(148, 116, 91, 0.12);
+    background: white;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+/* Message */
+
+.message-group {
+    margin-top: 25px;
+}
+
+.character-count {
+    text-align: right;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* Submit button */
+
+.form-footer {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.form-footer button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: var(--brown);
+    color: var(--light-cream);
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-footer button span {
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+.form-footer button:hover {
+    background: var(--dark-brown);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(53, 35, 24, 0.2);
+}
+
+.form-footer button:active {
+    transform: translateY(0);
+}
+
+.form-footer button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.privacy-note {
+    margin-top: 13px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* Success message */
+
+.success-message {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #edf4e9;
+    color: var(--success);
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.success-message span {
+    font-weight: bold;
+    margin-right: 7px;
+}
+
+/* Bottom footer */
+
+.form-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px solid var(--border);
+    margin-top: 35px;
+    padding-top: 20px;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+/* Entrance animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

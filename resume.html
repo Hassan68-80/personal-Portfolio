@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Hassan Ali</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+</head>
+<body>
+  <nav class="navbar sticky">
+    <div class="max-width">
+      <div class="logo"><a href="indexes.html">Portfo<span>lio.</span></a></div>
+      <ul class="menu">
+        <li><a href="indexes.html#home">Home</a></li>
+        <li><a href="indexes.html#about">About</a></li>
+        <li><a href="indexes.html#services">Services</a></li>
+        <li><a href="/indexes.html#skills">Skills</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+        <li><a href="hireMe.html">Contact</a></li>
+      </ul>
+      <div class="menu-btn"><i class="fas fa-bars"></i></div>
+    </div>
+  </nav>
+
+  <section class="pg resume">
+    <div class="max-width">
+      <h2 class="title">Resume</h2>
+
+      <div class="snap rv">
+        <img src="linked in pfp.jpg" alt="Hassan Ali Kilas">
+        <div>
+          <h3>Hassan Ali Kilas</h3>
+          <p>Software Developer | Java &amp; Spring Boot | Full-Stack Web Development</p>
+          <ul class="chips">
+            <li><i class="fas fa-map-marker-alt"><a href="https://maps.app.goo.gl/hDhfeWrw8GSSzn98A"></i>Calgary, AB, Canada</a></li>
+            <li><i class="fab fa-linkedin"></i><a href="https:www.linkedin.com/in/hassan-ali-2ab8b1343">hassan-ali-kilas</a></li>
+          </ul>
+          <a class="btn" href="Hassan_Ali_Kilas_Software_Resume.pdf" download>Download CV</a><a class="btn" href="hireMe.html">Hire me</a>
+        </div>
+      </div>
+
+      <div class="filters">
+        <button class="on" data-f="all">All</button>
+        <button data-f="summary">Summary</button>
+        <button data-f="skills">Skills</button>
+        <button data-f="edu">Education</button>
+        <button data-f="more">Certifications &amp; Languages</button>
+      </div>
+
+      <div class="pg-grid">
+        <article class="rcard wide rv" data-c="summary">
+          <h4><i class="fas fa-user"></i>Professional Summary</h4>
+          <p>Results-driven Software Developer with hands-on back-end and full-stack development experience, backed by a Bachelor of Science in Electrical and Electronics Engineering and ongoing Software Development studies. Proficient in designing, building, and optimizing scalable applications using Java, Spring Boot, SQL, PostgreSQL, C++, HTML, CSS, JavaScript, and Git. Experienced in agile team collaboration, RESTful API development, database management, and integrating AI-driven systems.</p>
+        </article>
+
+        <article class="rcard rv" data-c="skills">
+          <h4><i class="fas fa-code"></i>Technical Skills</h4>
+          <p><b>Back-End &amp; Languages</b><small>Java, Spring Boot, C++, SQL</small></p>
+          <p><b>Front-End</b><small>HTML5, CSS3, JavaScript</small></p>
+          <p><b>Databases</b><small>PostgreSQL, Relational Database Design, Query Optimization</small></p>
+          <p><b>Tools &amp; Version Control</b><small>Git, GitHub, AutoCAD, MATLAB, ETAP</small></p>
+          <p><b>Core Competencies</b><small>RESTful APIs, Object-Oriented Programming (OOP), Troubleshooting, System Architecture, Agile Collaboration</small></p>
+        </article>
+
+        <article class="rcard rv" data-c="edu">
+          <h4><i class="fas fa-graduation-cap"></i>Education</h4>
+          <p><b>Diploma in Software Development</b><small>Bow Valley College, Calgary, AB</small><small>Expected 2028</small></p>
+          <p><b>BSc Electrical &amp; Electronics Engineering</b><small>Chuka University</small><small>2024</small></p>
+        </article>
+
+        <article class="rcard rv" data-c="more">
+          <h4><i class="fas fa-certificate"></i>Certifications</h4>
+          <p><b>Occupational Safety and Health (OSH)</b><small>Udemy</small></p>
+          <p><b>WHMIS Certification</b><small>Constructive Solutions, 2026</small></p>
+        </article>
+
+        <article class="rcard rv" data-c="more">
+          <h4><i class="fas fa-language"></i>Languages</h4>
+          <p><b>English</b><small>Fluent</small></p>
+          <p><b>Kiswahili</b><small>Fluent</small></p>
+          <p><b>Arabic</b><small>Intermediate</small></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script src="pages.js"></script>
+</body>
+</html>

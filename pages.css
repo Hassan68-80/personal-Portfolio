@@ -1,0 +1,402 @@
+.pg {
+  padding: 140px 0 80px;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+.pg.dark {
+  background: #111;
+  color: #fff;
+}
+.pg.dark .title::before {
+  background: #fff;
+}
+.pg.dark .title::after {
+  background: #111;
+}
+.resume .title::after {
+  content: "My Snapshot";
+}
+.experience .title::after {
+  content: "where i worked";
+}
+.hobby .title::after {
+  content: "what i enjoy";
+}
+.pg [hidden] {
+  display: none !important;
+}
+.pg :focus-visible {
+  outline: 3px solid crimson;
+  outline-offset: 3px;
+}
+.navbar .menu li a.active {
+  border-bottom: 2px solid #fff;
+}
+.btn {
+  display: inline-block;
+  margin: 0 8px 8px 0;
+  padding: 10px 26px;
+  background: crimson;
+  color: #fff;
+  border: 2px solid crimson;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all .3s ease;
+}
+.btn:hover {
+  background: none;
+  color: crimson;
+}
+
+/* Resume */
+.snap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 30px;
+  padding: 35px;
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+}
+.snap img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid crimson;
+  animation: ring 2s ease-out infinite;
+}
+.snap h3 {
+  font: 600 30px 'Ubuntu', sans-serif;
+}
+.snap p {
+  margin: 6px 0 14px;
+  color: #ccc;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  list-style: none;
+}
+.chips li {
+  padding: 6px 14px;
+  background: #222;
+  border-radius: 20px;
+  font-size: 14px;
+}
+.chips i {
+  margin-right: 8px;
+  color: crimson;
+}
+.chips a {
+  color: #fff;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.filters button {
+  padding: 8px 18px;
+  background: none;
+  color: crimson;
+  border: 2px solid crimson;
+  border-radius: 6px;
+  font: 500 15px 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+.filters button.on,
+.filters button:hover {
+  background: crimson;
+  color: #fff;
+}
+.pg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+.rcard {
+  padding: 25px;
+  border: 1px solid #e3e3e3;
+  border-top: 4px solid crimson;
+  border-radius: 6px;
+}
+.rcard.wide {
+  grid-column: 1 / -1;
+}
+.rcard h4 {
+  margin-bottom: 12px;
+  font: 500 22px 'Ubuntu', sans-serif;
+}
+.rcard h4 i {
+  margin-right: 10px;
+  color: crimson;
+}
+.rcard p {
+  margin-bottom: 10px;
+}
+.rcard b {
+  color: crimson;
+  font-weight: 600;
+}
+.rcard small {
+  display: block;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Experience */
+.tline {
+  position: relative;
+  max-width: 850px;
+  margin: auto;
+  padding-left: 40px;
+  border-left: 3px solid crimson;
+}
+.tl {
+  position: relative;
+  margin-bottom: 28px;
+  background: #222;
+  border-radius: 6px;
+  transition: background .3s ease;
+}
+.tl:hover {
+  background: #2c2c2c;
+}
+.tl::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: -50px;
+  width: 18px;
+  height: 18px;
+  background: crimson;
+  border-radius: 50%;
+  animation: dot 1.8s ease-in-out infinite;
+}
+.tl-head {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 20px 60px 20px 25px;
+  background: none;
+  border: 0;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.tl-head b {
+  display: block;
+  font: 500 21px 'Ubuntu', sans-serif;
+}
+.tl-head small {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+  color: #bbb;
+}
+.tl-head::after {
+  content: "+";
+  position: absolute;
+  top: 14px;
+  right: 25px;
+  font-size: 30px;
+  color: crimson;
+}
+.tl.open .tl-head::after {
+  content: "–";
+}
+.tl ul {
+  display: none;
+  padding: 0 25px 22px 45px;
+}
+.tl li {
+  margin-top: 8px;
+}
+.tl.open ul {
+  display: block;
+  animation: fadeUp .5s ease;
+}
+
+/* Hobby */
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+.hcard {
+  overflow: hidden;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+  transition: transform .3s ease;
+}
+.hcard:hover {
+  transform: translateY(-8px);
+}
+.himg {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 210px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #111, crimson);
+}
+.himg::before {
+  content: "\f03e";
+  font: 900 54px "Font Awesome 5 Free";
+  color: rgba(255, 255, 255, .7);
+}
+.himg img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.himg::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .5), transparent);
+  transform: skewX(-20deg);
+}
+.hcard:hover .himg::after {
+  animation: shine .8s ease;
+}
+.hbody {
+  padding: 22px;
+}
+.hbody h4 {
+  margin-bottom: 8px;
+  font: 500 22px 'Ubuntu', sans-serif;
+}
+.hbody p {
+  margin-bottom: 16px;
+  color: #555;
+}
+.like {
+  padding: 6px 16px;
+  background: none;
+  color: crimson;
+  border: 2px solid crimson;
+  border-radius: 20px;
+  font: 500 14px 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+.like.on,
+.like:hover {
+  background: crimson;
+  color: #fff;
+}
+
+/* Animations - Resume: fadeUp + ring | Experience: slideIn + dot | Hobby: zoomIn + shine */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+}
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+}
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(.85);
+  }
+}
+@keyframes ring {
+  from {
+    box-shadow: 0 0 0 0 rgba(220, 20, 60, .6);
+  }
+  to {
+    box-shadow: 0 0 0 24px rgba(220, 20, 60, 0);
+  }
+}
+@keyframes dot {
+  50% {
+    transform: scale(1.35);
+    box-shadow: 0 0 12px crimson;
+  }
+}
+@keyframes shine {
+  to {
+    left: 130%;
+  }
+}
+@media (scripting: enabled) {
+  .rv {
+    opacity: 0;
+  }
+}
+.rv.in {
+  opacity: 1;
+  animation: fadeUp .7s ease backwards;
+}
+.tl.rv.in {
+  animation-name: slideIn;
+}
+.hcard.rv.in {
+  animation-name: zoomIn;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pg * {
+    animation: none !important;
+  }
+  .rv {
+    opacity: 1 !important;
+  }
+}
+
+/* Mobile menu: the hamburger button appears on narrow screens */
+@media (max-width: 1100px) {
+  .navbar .max-width,
+  .pg .max-width {
+    padding: 0 30px;
+  }
+  .navbar .logo,
+  .navbar .max-width > .menu-btn {
+    position: relative;
+    z-index: 1000;
+  }
+  .navbar .max-width > .menu-btn {
+    display: block;
+  }
+  .navbar .menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    padding-top: 80px;
+    background: #111;
+    text-align: center;
+    transition: left .3s ease;
+  }
+  .navbar .menu.active {
+    left: 0;
+  }
+  .navbar .menu li {
+    display: block;
+  }
+  .navbar .menu li a {
+    display: inline-block;
+    margin: 18px 0;
+    font-size: 24px;
+  }
+}

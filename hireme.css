@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+    --cream: #f5efe4;
+    --light-cream: #fffdf8;
+    --brown: #543b2b;
+    --dark-brown: #352318;
+    --medium-brown: #94745b;
+    --border: #dfd1bd;
+    --muted: #897b6d;
+    --success: #466b45;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 50vh;
+    background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark-brown);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 18px;
+}
+
+/* Main container */
+
+.form-container {
+    width: 100%;
+    max-width: 780px;
+    margin: auto;
+    animation: appear 0.8s ease;
+}
+
+.contact-card {
+    background: var(--light-cream);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 45px 50px;
+    box-shadow: 0 15px 45px rgba(65, 43, 25, 0.09);
+}
+
+/* Header */
+
+.form-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--cream);
+    color: var(--medium-brown);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 9px 16px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+.form-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: var(--dark-brown);
+    margin-bottom: 12px;
+}
+
+.form-header h1 span {
+    color: var(--medium-brown);
+}
+
+.form-header p {
+    max-width: 480px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* Form grid */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--brown);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    background: #fffefa;
+    color: var(--dark-brown);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    transition: all 0.25s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #b2a496;
+}
+
+/* Input focus effects */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--medium-brown);
+    box-shadow: 0 0 0 3px rgba(148, 116, 91, 0.12);
+    background: white;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+/* Message */
+
+.message-group {
+    margin-top: 25px;
+}
+
+.character-count {
+    text-align: right;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* Submit button */
+
+.form-footer {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.form-footer button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: var(--brown);
+    color: var(--light-cream);
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.form-footer button span {
+    margin-left: 10px;
+    font-size: 18px;
+}
+.form-footer button:hover {
+    background: var(--dark-brown);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(53, 35, 24, 0.2);
+}
+.form-footer button:active {
+    transform: translateY(0);
+}
+
+.form-footer button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.privacy-note {
+    margin-top: 13px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* Success message */
+
+.success-message {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #edf4e9;
+    color: var(--success);
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.success-message span {
+    font-weight: bold;
+    margin-right: 7px;
+}
+
+/* Bottom footer */
+
+.form-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px solid var(--border);
+    margin-top: 35px;
+    padding-top: 20px;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+.success-message {
+    display: none;
+    margin-top: 20px;
+    padding: 15px 20px;
+    background-color: #e8f5e9;
+    color: #276738;
+    border: 1px solid #b7dfbd;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.success-message span {
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Entrance animation */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
