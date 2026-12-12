@@ -1,32 +1,30 @@
-    var typed = new Typed(".typing-1", {
-        strings: [ "Developer",  "Designer", "Freelancer", "Electrical Engineer" , "Programmer", "Web Designer",  "Web Developer"],
-        typeSpeed: 100,
-        backSpeed: 60,
-        loop: true
+const typedStrings = [
+    "Developer", "Designer", "Freelancer", "Electrical Engineer",
+    "Programmer", "Web Designer", "Web Developer"
+];
+
+if (typeof Typed !== "undefined") {
+    [".typing-1", ".typing-2"].forEach(function (selector) {
+        if (document.querySelector(selector)) {
+            new Typed(selector, {
+                strings: typedStrings,
+                typeSpeed: 100,
+                backSpeed: 60,
+                loop: true
+            });
+        }
     });
-    var typed = new Typed(".typing-2", {
-        strings: [ "Developer",  "Designer", "Freelancer", "Electrical Engineer" , "Programmer", "Web Designer",  "Web Developer"],
-        typeSpeed: 100,
-        backSpeed: 60,
-        loop: true
-    });
-emailjs.init({
-    publicKey: "jGkH81oeU6hDvcPi3"
-});
+}
+if (typeof emailjs !== "undefined") {
+    emailjs.init({ publicKey: "jGkH81oeU6hDvcPi3" });
+}
 
 const hireForm = document.getElementById("hireForm");
 
 if (hireForm) {
 
-    if (typeof emailjs !== "undefined") {
-        emailjs.init({
-            publicKey: "jGkH81oeU6hDvcPi3"
-        });
-    }
-
     const message = document.getElementById("message");
     const charCount = document.getElementById("charCount");
-
     const successMessage = document.getElementById("successMessage");
     const submitBtn = document.getElementById("submitBtn");
 
@@ -58,7 +56,15 @@ if (hireForm) {
             return;
         }
 
+        // Make sure the EmailJS library actually loaded
+        if (typeof emailjs === "undefined") {
+            console.error("EmailJS library is not loaded.");
+            showFeedback("<span>!</span> Email service failed to load. Please refresh and try again.", false);
+            return;
+        }
+
         // Collect form information
+        // (keys must match the {{variables}} in your EmailJS template)
         const formData = {
             name: document.getElementById("name").value.trim(),
             email: document.getElementById("email").value.trim(),
@@ -115,10 +121,7 @@ if (hireForm) {
     });
 }
 
-// 
-// 
-// 
-// Small interactions for the Resume, Experience and Hobby pages (plain JavaScript, no libraries)
+// Portfolio site features
 (function () {
     const all = (sel) => document.querySelectorAll(sel);
 
@@ -129,12 +132,12 @@ if (hireForm) {
         const icon = burger.querySelector("i");
         burger.addEventListener("click", function () {
             menu.classList.toggle("active");
-            icon.classList.toggle("fa-times");
+            if (icon) icon.classList.toggle("fa-times");
         });
         menu.addEventListener("click", function (e) {
             if (e.target.tagName === "A") {
                 menu.classList.remove("active");
-                icon.classList.remove("fa-times");
+                if (icon) icon.classList.remove("fa-times");
             }
         });
     }
@@ -161,13 +164,6 @@ if (hireForm) {
             all(".rcard").forEach(function (card) {
                 card.hidden = btn.dataset.f !== "all" && card.dataset.c !== btn.dataset.f;
             });
-        });
-    });
-
-    // Experience: open / close a job
-    all(".tl-head").forEach(function (head) {
-        head.addEventListener("click", function () {
-            head.setAttribute("aria-expanded", head.parentElement.classList.toggle("open"));
         });
     });
 
