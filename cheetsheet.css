@@ -1,0 +1,132 @@
+.cheat .title::after {
+    content: "what i learned";
+}
+
+.cheat-intro {
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.csec {
+    margin-bottom: 50px;
+}
+
+.csec h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    font: 500 26px 'Ubuntu', sans-serif;
+}
+
+.csec h3 i {
+    color: crimson;
+}
+
+/* Table card (same shadow/radius as .hcard) */
+.twrap {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+.ctable {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+.ctable thead th {
+    padding: 14px 20px;
+    background: #111;
+    color: #fff;
+    font: 500 15px 'Poppins', sans-serif;
+    text-align: left;
+    border-bottom: 3px solid crimson;
+}
+
+.ctable td {
+    padding: 16px 20px;
+    vertical-align: top;
+    border-bottom: 1px solid #e3e3e3;
+    font-size: 15px;
+}
+
+.ctable tr:last-child td {
+    border-bottom: 0;
+}
+
+.ctable tbody tr {
+    transition: background .3s ease;
+}
+
+.ctable tbody tr:hover {
+    background: #fafafa;
+}
+
+.ctable td:nth-child(1) {
+    width: 20%;
+    font-weight: 600;
+    color: crimson;
+}
+
+.ctable td:nth-child(2) {
+    width: 30%;
+    color: #555;
+}
+
+.ctable pre {
+    margin: 0;
+    padding: 12px 14px;
+    background: #111;
+    color: #f1f1f1;
+    border-left: 3px solid crimson;
+    border-radius: 6px;
+    overflow-x: auto;
+    font: 13px/1.6 Consolas, Monaco, monospace;
+}
+
+.note {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #555;
+}
+
+@media (max-width: 760px) {
+    .ctable {
+        min-width: 0;
+    }
+
+    .ctable thead {
+        display: none;
+    }
+
+    .ctable tr {
+        display: block;
+        border-bottom: 1px solid #e3e3e3;
+        padding: 10px 0;
+    }
+
+    .ctable td {
+        display: block;
+        width: auto !important;
+        padding: 8px 18px;
+        border: 0;
+    }
+
+    .ctable td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 4px;
+        font-size: 12px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: #888;
+    }
+}
+
+.csec h3 small {
+    font: 400 14px 'Poppins', sans-serif;
+    color: #888;
+}
