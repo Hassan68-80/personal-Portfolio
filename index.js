@@ -177,3 +177,30 @@ if (hireForm) {
         });
     });
 })();
+    // Scroll-to-top button
+    const scrollBtn = document.querySelector(".scroll-up-btn");
+    if (scrollBtn) {
+        window.addEventListener("scroll", function () {
+            scrollBtn.classList.toggle("show", window.scrollY > 200);
+        });
+        scrollBtn.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    }
+    const skillsSection = document.querySelector(".skills");
+    if (skillsSection) {
+        skillsSection.querySelectorAll(".bars").forEach(function (bar) {
+            const percent = bar.querySelector(".info span:last-child").textContent.trim();
+            bar.querySelector(".line").style.setProperty("--w", percent);
+        });
+
+        const skillsObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    skillsSection.classList.add("animate");
+                    skillsObserver.disconnect();
+                }
+            });
+        }, { threshold: 0.3 });
+        skillsObserver.observe(skillsSection);
+    }

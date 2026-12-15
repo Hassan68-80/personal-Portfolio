@@ -30,13 +30,12 @@ section{
     padding: 0 80px;
     margin: auto;
 }
-.about, .services, .skills, .teams, .contact, footer{
+.about, .services, .skills, footer{
     font-family: 'Poppins', sans-serif;
 }
 .about .about-content,
 .services .serv-content,
-.skills .skills-content,
-.contact .contact-content{
+.skills .skills-content{
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -126,6 +125,7 @@ section .title::after{
     cursor: pointer;
     display: none;
 }
+
 .scroll-up-btn{
     position: fixed;
     height: 45px;
@@ -151,7 +151,7 @@ section .title::after{
     pointer-events: auto;
 }
 .scroll-up-btn:hover{
-    filter: brightness(90%);
+    filter: brightness(50%);
 }
 /* home section styling */
 .home{
@@ -247,16 +247,14 @@ section .title::after{
     background: none;
 }
 /* services section styling */
-.services, .teams{
+.services{
     color:#fff;
     background: #111;
 }
-.services .title::before,
-.teams .title::before{
+.services .title::before{
     background: #fff;
 }
-.services .title::after,
-.teams .title::after{
+.services .title::after{
     background: #111;
     content: "what i provide";
 }
@@ -317,6 +315,19 @@ section .title::after{
     border: 2px solid crimson;
     transition: all 0.3s ease;
 }
+.skills .skills-content .right .line::before{
+    content: "";
+    position: absolute;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: crimson;
+    width: 0;
+    transition: width 1.5s ease;
+}
+.skills.animate .skills-content .right .line::before{
+    width: var(--w);
+}
 .skills .skills-content .left a:hover{
     color: crimson;
     background: none;
@@ -339,31 +350,6 @@ section .title::after{
     width: 100%;
     background: lightgrey;
     position: relative;
-}
-.skills .skills-content .right .line::before{
-    content: "";
-    position: absolute;
-    height: 100%;
-    left: 0;
-    top: 0;
-    background: crimson;
-}
-.skills-content .right .html::before{
-    width: 90%;
-}
-.skills-content .right .css::before{
-    width: 60%;
-}
-.skills-content .right .js::before{
-    width: 80%;
-}
-.skills-content .right .cpp::before{
-    width: 50%;
-}
-.skills-content .right .sql::before{
-    width: 70%;
-}.skills-content .right .java::before{
-    width: 90%;
 }
 /* hire me*/
 .form-header h1 {
@@ -621,8 +607,7 @@ section .title::after{
         width: calc(50% - 10px);
         margin-bottom: 20px;
     }
-    .skills .skills-content .column,
-    .contact .contact-content .column{
+    .skills .skills-content .column{
         width: 100%;
         margin-bottom: 35px;
     }
