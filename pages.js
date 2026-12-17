@@ -43,12 +43,7 @@
         });
     });
 
-    // Experience: open / close a job
-    all(".tl-head").forEach(function (head) {
-        head.addEventListener("click", function () {
-            head.setAttribute("aria-expanded", head.parentElement.classList.toggle("open"));
-        });
-    });
+   
 
     // Hobby: like button
     all(".like").forEach(function (btn) {
